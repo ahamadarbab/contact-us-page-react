@@ -9,27 +9,7 @@ body {
     font-family: "Poppins", sans-serif;
 }
 
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 30px;
-    height: 72px;
-}
-
 .container {
     max-width: 1280px;
-    max-width: 0 auto;
-}
-
-nav .navMenu {
-    display: flex;
-    list-style: none;
-    gap: 24px;
-}
-
-nav .navMenu a {
-    text-decoration: none;
-    color: inherit;
-    font-weight: 500;
+    margin: 0 auto;
 }

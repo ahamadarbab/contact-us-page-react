@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
-import NavBar from './components/NavBar'
+import NavBar from './components/NavBar/NavBar'
+import ContactHeader from './components/ContactHeader/ContactHeader'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -8,6 +9,7 @@ function App() {
   return (
       <div>
         <NavBar />
+        <ContactHeader />
       </div>
   )
 }
